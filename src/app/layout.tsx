@@ -7,9 +7,9 @@ import "@fontsource/ibm-plex-mono/500.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Kenan Umut Pulat — Web Geliştirici & AI Operasyon Uzmanı",
+  title: "Kenan Umut Pulat — Web & AI Operations",
   description:
-    "Ölçeklenebilir web sistemleri, 600+ programatik SEO sayfası, 100+ açılış sayfası ve VPS/Nginx dağıtım altyapıları.",
+    "Websites, 600+ page programmatic SEO systems, and AI-assisted digital workflows for international companies, startups, and agencies.",
 };
 
 export default function RootLayout({
@@ -18,8 +18,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr">
-      <body className="min-h-screen bg-ivory text-ink antialiased">
+    <html lang="en">
+      <body className="min-h-screen bg-[#F7F6F2] text-[#161615] antialiased">
         {children}
       </body>
     </html>

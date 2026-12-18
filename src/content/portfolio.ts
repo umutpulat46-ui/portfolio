@@ -223,10 +223,6 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
               src: "/projects/ravion-4.jpg",
               caption: "Klinik diyetisyen, online diyet ve sağlık dikeyi web şablonları",
             },
-            {
-              src: "/projects/ravion-5.jpg",
-              caption: "Şeffaf fiyatlandırma yapısı ve kurumsal müşteri referans alanı",
-            },
           ],
           problemTitle: "Proje Bağlamı",
           problemBody:
@@ -337,12 +333,12 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         {
           id: "sunbeam",
           num: "04",
-          client: "Sunbeam Innovations · Wisconsin & Virginia, ABD",
+          client: "ABD Güneş Enerjisi Platformu · WI & VA",
           year: "2026",
-          title: "Sunbeam Innovations — Veri Odaklı Güneş Enerjisi Mimarisi",
+          title: "Veri Odaklı Güneş Enerjisi ve 275+ Sayfa SEO Platformu",
           metricBadge: "Enerji & Mimari Web",
           description:
-            "Wisconsin ve Virginia'daki üst segment konutlar ile ticari tesisler için uydu verisi destekli güneş enerjisi altyapıları kuran Sunbeam Innovations'ın dijital yüzünü tasarlayıp geliştirdim.",
+            "Wisconsin ve Virginia'daki üst segment konutlar ile ticari tesisler için uydu verisi destekli güneş enerjisi altyapıları kuran ABD merkezli enerji platformunun dijital yüzünü tasarlayıp geliştirdim.",
           detail:
             "Mimari fotoğrafçılık hissini koruyan tam ekran görsel katmanlar, üç aşamalı mühendislik metodolojisi ve konut/ticari ayrımına göre özelleştirilmiş rapor talep akışları bir araya getirildi.",
           stackLine: "Mimari Arayüz Tasarımı · Responsive Frontend · Özel Rapor Hunisi · Kurumsal Sunum",
@@ -422,12 +418,12 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         "ABD merkezli ajans liderliği, kurumsal B2B teslimatlar, ürün projeleri ve akademik altyapım.",
       entries: [
         {
-          role: "Web Developer & AI Operations Lead",
+          role: "Web & AI Operations",
           company: "Ravion Digital Media LLC",
           meta: "ABD Merkezli",
-          period: "Mar 2026 – Eki 2026",
+          period: "2026 (6 ay)",
           summary:
-            "Ajansın kendi mağaza altyapısının yanı sıra Kinetic Fuel Group ve Sunbeam Innovations gibi B2B müşteriler için web platformları, 600+ SEO sayfası ve VPS yayın süreçlerini yönettim.",
+            "Ajansın kendi mağaza altyapısının yanı sıra yakıt lojistiği ve güneş enerjisi alanındaki kurumsal B2B müşteriler için web platformları, 600+ SEO sayfası ve VPS yayın süreçlerini yönettim.",
           highlights: [
             "600+ dinamik ve statik sayfadan oluşan Hub & Spoke programatik SEO kurgusu",
             "Sektörel mağaza şablonları ve 3D Spline bileşenleriyle 100+ mobil uyumlu sayfa",
@@ -521,13 +517,13 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
   },
   en: {
     meta: {
-      title: "Kenan Umut Pulat — Web Developer & AI Operations Specialist",
+      title: "Kenan Umut Pulat — Web & AI Operations",
       description:
-        "Clean interfaces, Next.js & Supabase web apps, 600+ page programmatic SEO architectures, and Nginx VPS setups.",
+        "Websites, 600+ page programmatic SEO systems, and AI-assisted digital workflows for international companies, startups, and agencies.",
     },
     cvHref: "/Kenan-Umut-Pulat-CV-EN.pdf",
     nav: {
-      work: "Projects",
+      work: "Work",
       process: "How I Work",
       experience: "Background",
       contact: "Contact",
@@ -536,13 +532,13 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     },
     hero: {
       greeting: "Hi, I'm Kenan Umut.",
-      headline: "Websites with clean design",
-      headlineAccent: "and solid plumbing underneath.",
-      bio: "I build across full-stack Next.js apps, 600+ page programmatic SEO architectures, and live Nginx servers. Below are real captures from platforms I shipped for a US digital media agency, enterprise B2B clients, and my own GitHub builds.",
+      headline: "Websites and SEO systems with clean design",
+      headlineAccent: "and reliable execution underneath.",
+      bio: "I build and manage Next.js websites, large-scale programmatic SEO architectures, and digital workflows for companies, startups, and agencies across Europe and the US.",
       primaryCta: "Start a conversation",
       secondaryCta: "Explore real projects",
       cvDownloadCta: "Download CV (PDF)",
-      portraitRole: "Web Developer & AI Operations",
+      portraitRole: "Web & AI Operations",
       portraitLocation: "Burdur, TR",
       stats: [
         { number: "600+", label: "Programmatic SEO pages live" },
@@ -590,10 +586,6 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             {
               src: "/projects/ravion-4.jpg",
               caption: "Clinical dietitian, sports nutrition, and healthcare practice templates",
-            },
-            {
-              src: "/projects/ravion-5.jpg",
-              caption: "Transparent pricing standards and verified B2B client review",
             },
           ],
           problemTitle: "Project Context",
@@ -705,12 +697,12 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         {
           id: "sunbeam",
           num: "04",
-          client: "Sunbeam Innovations · Wisconsin & Virginia, US",
+          client: "US Clean Energy Client · WI & VA",
           year: "2026",
-          title: "Sunbeam Innovations — Precision Solar Offset Architecture",
+          title: "Precision Solar Architecture — Web & 275+ Page SEO Platform",
           metricBadge: "Clean Energy & Architecture",
           description:
-            "Created the web presence for Sunbeam Innovations, an engineering-led solar infrastructure firm serving high-net-worth residences and commercial facilities in Wisconsin and Virginia.",
+            "Created the web presence for a US engineering-led solar infrastructure platform serving high-net-worth residences and commercial facilities in Wisconsin and Virginia.",
           detail:
             "Balanced full-bleed architectural imagery with a clear 3-phase engineering methodology and segmented conversion paths for residential estates versus commercial properties.",
           stackLine: "Architectural UI · Responsive Frontend · Dual Lead Funnels · Performance Tuning",
@@ -734,7 +726,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           ],
           problemTitle: "Project Context",
           problemBody:
-            "Positioned well above pushy retail solar installers, Sunbeam needed a refined architectural digital presence proving its systems are engineered from satellite mapping and hard utility data.",
+            "Positioned well above pushy retail solar installers, the firm needed a refined architectural digital presence proving its systems are engineered from satellite mapping and hard utility data.",
           stepsTitle: "What I Built",
           architectureSteps: [
             "Paired architectural photography with crisp editorial typography and translucent glass-panel methodology cards.",
@@ -790,12 +782,12 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         "High-volume US agency production, enterprise client builds, independent products, and formal web design study.",
       entries: [
         {
-          role: "Web Developer & AI Operations Lead",
+          role: "Web & AI Operations",
           company: "Ravion Digital Media LLC",
           meta: "US-Based Agency",
-          period: "Mar 2026 – Oct 2026",
+          period: "2026 (6 mos)",
           summary:
-            "Built the agency's template storefront, delivered B2B client platforms (including Kinetic Fuel Group and Sunbeam Innovations), and scaled 600+ SEO pages.",
+            "Built the agency's template storefront, delivered enterprise B2B client platforms in fuel logistics and solar infrastructure, and scaled 600+ SEO pages.",
           highlights: [
             "600+ dynamic and static pages deployed on hybrid Hub & Spoke SEO architecture",
             "100+ responsive industry templates and landing pages with 3D Spline & interactive UI",
@@ -880,7 +872,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       copyEmail: "Copy address",
       copiedEmail: "Copied",
       downloadCv: "Download CV (PDF)",
-      timezoneNote: "Based in Burdur, Türkiye (UTC+3) · Typically reply the same day.",
+      timezoneNote: "Based in Türkiye (UTC+3) · Available across European and US Eastern hours.",
     },
     footer: {
       rights: "Kenan Umut Pulat — Burdur, Türkiye",
