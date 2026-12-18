@@ -9,7 +9,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Kenan Umut Pulat — Web & AI Operations",
   description:
-    "Websites, 600+ page programmatic SEO systems, and AI-assisted digital workflows for international companies, startups, and agencies.",
+    "Next.js web platforms, 600+ page programmatic SEO architectures, interactive 3D interfaces, and active development of rpmscore.com. Based in Antalya, Türkiye.",
 };
 
 export default function RootLayout({

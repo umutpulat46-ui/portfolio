@@ -10,8 +10,13 @@ import { ScrollProjectStack } from "./ScrollProjectStack";
 const CONTACT_EMAIL = "umutpulat46@gmail.com";
 const LINKEDIN_URL = "https://www.linkedin.com/in/kenan-umut-pulat-984869361";
 const GITHUB_URL = "https://github.com/umutpulat46-ui";
+const LOCALES: Locale[] = ["en", "de", "es", "tr"];
 
 type SectionId = "work" | "process" | "background" | "contact";
+
+function isValidLocale(val: string | null): val is Locale {
+  return val === "en" || val === "de" || val === "es" || val === "tr";
+}
 
 function ArrowUpRight({ className = "h-4 w-4" }: { className?: string }) {
   return (
@@ -60,12 +65,12 @@ export function PortfolioExperience() {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const q = params.get("lang");
-    if (q === "en" || q === "tr") {
+    if (isValidLocale(q)) {
       setLocale(q);
       return;
     }
     const saved = window.localStorage.getItem("kup_lang");
-    if (saved === "en" || saved === "tr") {
+    if (isValidLocale(saved)) {
       setLocale(saved);
     }
   }, []);
@@ -155,7 +160,7 @@ export function PortfolioExperience() {
           </a>
 
           <nav
-            aria-label={locale === "tr" ? "Gezinme" : "Navigation"}
+            aria-label="Navigation"
             className="hidden items-center gap-6 lg:flex"
           >
             {navItems.map((item) => {
@@ -191,30 +196,21 @@ export function PortfolioExperience() {
               aria-label="Language"
               className="inline-flex items-center rounded-md border border-[#DFDCD4] bg-white p-0.5 text-xs"
             >
-              <button
-                type="button"
-                onClick={() => switchLocale("en")}
-                aria-pressed={locale === "en"}
-                className={`rounded-sm px-2 py-1 font-mono text-[11px] font-medium transition-colors ${
-                  locale === "en"
-                    ? "bg-[#161615] text-[#F7F6F2]"
-                    : "text-[#6E6C66] hover:text-[#161615]"
-                }`}
-              >
-                EN
-              </button>
-              <button
-                type="button"
-                onClick={() => switchLocale("tr")}
-                aria-pressed={locale === "tr"}
-                className={`rounded-sm px-2 py-1 font-mono text-[11px] font-medium transition-colors ${
-                  locale === "tr"
-                    ? "bg-[#161615] text-[#F7F6F2]"
-                    : "text-[#6E6C66] hover:text-[#161615]"
-                }`}
-              >
-                TR
-              </button>
+              {LOCALES.map((loc) => (
+                <button
+                  key={loc}
+                  type="button"
+                  onClick={() => switchLocale(loc)}
+                  aria-pressed={locale === loc}
+                  className={`rounded-sm px-2 py-1 font-mono text-[11px] font-medium uppercase transition-colors ${
+                    locale === loc
+                      ? "bg-[#161615] text-[#F7F6F2]"
+                      : "text-[#6E6C66] hover:text-[#161615]"
+                  }`}
+                >
+                  {loc}
+                </button>
+              ))}
             </div>
 
             <a
@@ -277,23 +273,32 @@ export function PortfolioExperience() {
 
       <main>
         {/* HERO */}
-        <section className="mx-auto max-w-6xl px-5 pb-12 pt-14 sm:px-8 sm:pt-20 lg:pb-16 lg:pt-24">
+        <section className="mx-auto max-w-6xl px-5 pb-12 pt-12 sm:px-8 sm:pt-16 lg:pb-16 lg:pt-20">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-8">
             <div className="lg:col-span-7">
-              <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#827F78]">
-                {locale === "en"
-                  ? "Web & AI Operations · Türkiye (UTC+3)"
-                  : "Web & AI Operasyon · Türkiye (UTC+3)"}
-              </p>
+              <div className="flex flex-wrap items-center gap-3">
+                <p className="font-mono text-xs uppercase tracking-[0.12em] text-[#827F78]">
+                  {t.hero.locationLine}
+                </p>
+                <a
+                  href={t.hero.activeBuild.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-sm border border-[#DFDCD4] bg-white px-2.5 py-0.5 font-mono text-[11px] text-[#161615] transition-colors hover:border-[#161615]"
+                >
+                  <span className="text-[#827F78]">{t.hero.activeBuild.label}:</span>
+                  <span className="font-medium">{t.hero.activeBuild.name} ↗</span>
+                </a>
+              </div>
 
-              <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-[#161615] sm:text-5xl lg:text-[3.35rem]">
+              <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-[#161615] sm:text-5xl lg:text-[3.2rem]">
                 {t.hero.headline}{" "}
                 <span className="font-serif font-normal italic tracking-[-0.015em] text-[#52504C]">
                   {t.hero.headlineAccent}
                 </span>
               </h1>
 
-              <p className="mt-6 max-w-[58ch] text-[16px] leading-[1.72] text-[#52504C] sm:text-[17px]">
+              <p className="mt-6 max-w-[58ch] text-[16px] leading-[1.72] text-[#52504C] sm:text-[16.5px]">
                 {t.hero.bio}
               </p>
 
@@ -425,7 +430,7 @@ export function PortfolioExperience() {
           </div>
         </section>
 
-        {/* HOW I WORK */}
+        {/* WORKING SETUP */}
         <section
           id="process"
           className="scroll-mt-20 border-y border-[#E2DFD7] bg-[#EFECE6]/60 py-16 lg:py-24"
@@ -461,10 +466,10 @@ export function PortfolioExperience() {
                 <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#827F78]">
                   {t.process.kicker}
                 </p>
-                <blockquote className="mt-3 font-serif text-2xl leading-[1.32] tracking-[-0.015em] text-[#161615] sm:text-3xl">
-                  &ldquo;{t.process.quote}&rdquo;
-                </blockquote>
-                <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-[#52504C]">
+                <h2 className="mt-2.5 text-2xl font-semibold leading-[1.2] tracking-[-0.025em] text-[#161615] sm:text-3xl">
+                  {t.process.heading}
+                </h2>
+                <p className="mt-4 max-w-2xl text-[15.5px] leading-[1.7] text-[#52504C]">
                   {t.process.sub}
                 </p>
 
@@ -686,14 +691,23 @@ export function PortfolioExperience() {
       <footer className="no-print border-t border-[#E2DFD7] bg-[#F7F6F2]">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-5 py-6 text-[13px] text-[#52504C] sm:flex-row sm:items-center sm:px-8">
           <p>{t.footer.rights}</p>
-          <div className="flex items-center gap-5">
-            <button
-              type="button"
-              onClick={() => switchLocale(locale === "tr" ? "en" : "tr")}
-              className="font-mono text-xs font-medium text-[#52504C] hover:text-[#161615]"
-            >
-              {locale === "tr" ? "EN / English" : "TR / Türkçe"}
-            </button>
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2 font-mono text-xs">
+              {LOCALES.map((loc) => (
+                <button
+                  key={loc}
+                  type="button"
+                  onClick={() => switchLocale(loc)}
+                  className={`uppercase transition-colors ${
+                    locale === loc
+                      ? "font-semibold text-[#161615] underline underline-offset-4"
+                      : "text-[#827F78] hover:text-[#161615]"
+                  }`}
+                >
+                  {loc}
+                </button>
+              ))}
+            </div>
             <a
               href="#top"
               className="font-mono text-xs font-medium text-[#161615] hover:underline"
