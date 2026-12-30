@@ -214,9 +214,9 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           liveUrl: "https://rpmscore.com",
           liveLabel: "Visit rpmscore.com",
           description:
-            "A U.S. automotive research, 100-point ownership scoring, and comparison platform covering 50 vehicle dossiers across sedans, SUVs, trucks, EVs, and sports cars.",
+            "A U.S. automotive research, 100-point ownership scoring, and comparison platform covering 12 vehicle dossiers across sedans, SUVs, trucks, EVs, and sports cars.",
           detail:
-            "Currently under active development with Next.js 15 App Router, TypeScript, Vercel Blob CMS, 45 pre-rendered 3-car comparison matchups, 8 buyer guides, and a live U.S. DOT NHTSA safety recall lookup API.",
+            "Currently under active development with Next.js 15 App Router, TypeScript, Vercel Blob CMS, 11 static comparison pages, a 3-car comparison tool, 8 buyer guides, and a live U.S. DOT NHTSA safety recall lookup API.",
           stackLine: "Next.js 15 · TypeScript · Vercel Blob · NHTSA Recall API · JSON-LD SEO",
           screens: [
             {
@@ -237,14 +237,14 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             "Built to organize U.S. vehicle specs, trims, ownership scoring, safety recalls, and side-by-side comparisons into a fast, crawlable Next.js architecture with structured JSON-LD data.",
           stepsTitle: "What Was Built",
           architectureSteps: [
-            "Structured 50 U.S. vehicle dossiers (/vehicles/[slug]) with trim breakdowns, 100-point ownership scores, and Car + FAQPage + BreadcrumbList JSON-LD.",
-            "Built a 3-car side-by-side comparison engine (/compare and 45 static matchup routes) with difference highlighting, monthly budget matcher, and saved garage.",
+            "Structured 12 U.S. vehicle dossiers (/vehicles/[slug]) with trim breakdowns, 100-point ownership scores, and Car + FAQPage + BreadcrumbList JSON-LD.",
+            "Built a 3-car side-by-side comparison engine (/compare and 11 static matchup routes) with difference highlighting, monthly budget matcher, and saved garage.",
             "Integrated live U.S. DOT NHTSA safety recall lookup (/api/nhtsa/recalls), universal search, and 8 programmatic 2026 U.S. buyer guides.",
             "Implemented a Vercel Blob backed CMS layer, referral attribution gateway, and compliance disclosures deployed live on rpmscore.com.",
           ],
           outcomes: [
             { value: "rpmscore.com", label: "Active live platform" },
-            { value: "50 Dossiers", label: "45 static comparisons & 8 guides" },
+            { value: "12 Dossiers", label: "11 static comparisons & 8 guides" },
             { value: "NHTSA API", label: "Live U.S. DOT recall lookup" },
           ],
         },
@@ -476,9 +476,9 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           meta: "Active Development · U.S. Market",
           period: "2026 – Present",
           summary:
-            "Building and maintaining a 50-vehicle U.S. automotive research, 3-car comparison, and NHTSA recall lookup platform on Next.js 15 and Vercel.",
+            "Building and maintaining a 12-vehicle U.S. automotive research, 3-car comparison, and NHTSA recall lookup platform on Next.js 15 and Vercel.",
           highlights: [
-            "50 U.S. vehicle dossiers, 45 comparison matchups, and 8 programmatic 2026 buyer guides",
+            "12 U.S. vehicle dossiers, 11 comparison matchups, and 8 programmatic 2026 buyer guides",
             "Live U.S. DOT NHTSA safety recall integration and Vercel Blob CMS management",
             "Structured JSON-LD schema (Car, FAQPage, BreadcrumbList) and compliance architecture",
           ],
@@ -633,9 +633,9 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           liveUrl: "https://rpmscore.com",
           liveLabel: "rpmscore.com öffnen",
           description:
-            "Eine US-Plattform für Fahrzeuganalysen, 100-Punkte-Bewertungen und Direktvergleiche mit 50 Fahrzeug-Dossiers über Limousinen, SUVs, Pickups, E-Autos und Sportwagen.",
+            "Eine US-Plattform für Fahrzeuganalysen, 100-Punkte-Bewertungen und Direktvergleiche mit 12 Fahrzeug-Dossiers über Limousinen, SUVs, Pickups, E-Autos und Sportwagen.",
           detail:
-            "Wird aktuell aktiv mit Next.js 15 App Router, TypeScript, Vercel Blob CMS, 45 statischen 3-Fahrzeug-Vergleichen, 8 Kaufratgebern und Live-Abfrage der US-DOT-NHTSA-Rückrufdatenbank weiterentwickelt.",
+            "Wird aktuell aktiv mit Next.js 15 App Router, TypeScript, Vercel Blob CMS, 11 statischen Vergleichsseiten, einem 3-Fahrzeug-Vergleich, 8 Kaufratgebern und Live-Abfrage der US-DOT-NHTSA-Rückrufdatenbank weiterentwickelt.",
           stackLine: "Next.js 15 · TypeScript · Vercel Blob · NHTSA API · JSON-LD SEO",
           screens: [
             {
@@ -656,14 +656,14 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             "Strukturierte Aufbereitung von US-Fahrzeugdaten, Ausstattungsvarianten, Sicherheitsrückrufen und Direktvergleichen in einer schnellen, SEO-optimierten Next.js-Architektur mit JSON-LD.",
           stepsTitle: "Umgesetzte Module",
           architectureSteps: [
-            "50 strukturierte Fahrzeug-Dossiers (/vehicles/[slug]) inkl. Car-, FAQPage- und BreadcrumbList-JSON-LD aufgebaut.",
-            "3-Fahrzeug-Vergleichs-Engine (/compare und 45 statische Vergleichsrouten) mit Differenzfilter und Budget-Matcher entwickelt.",
+            "12 strukturierte Fahrzeug-Dossiers (/vehicles/[slug]) inkl. Car-, FAQPage- und BreadcrumbList-JSON-LD aufgebaut.",
+            "3-Fahrzeug-Vergleichs-Engine (/compare und 11 statische Vergleichsrouten) mit Differenzfilter und Budget-Matcher entwickelt.",
             "Live-Anbindung der US-Verkehrsbehörde NHTSA (/api/nhtsa/recalls), globale Suche und 8 datengetriebene Kaufratgeber integriert.",
             "CMS-Verwaltung über Vercel Blob sowie rechtliche Compliance-Seiten live auf rpmscore.com ausgerollt.",
           ],
           outcomes: [
             { value: "rpmscore.com", label: "Aktives Live-Produkt" },
-            { value: "50 Dossiers", label: "45 Vergleiche & 8 Ratgeber" },
+            { value: "12 Dossiers", label: "11 Vergleiche & 8 Ratgeber" },
             { value: "NHTSA API", label: "Live-Rückrufabfrage" },
           ],
         },
@@ -895,9 +895,9 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           meta: "Aktive Entwicklung · US-Markt",
           period: "2026 – Heute",
           summary:
-            "Entwicklung und laufender Ausbau einer US-Automobilplattform mit 50 Fahrzeug-Dossiers, 3-Wege-Vergleich und Live-NHTSA-Rückrufabfrage auf Next.js 15 & Vercel.",
+            "Entwicklung und laufender Ausbau einer US-Automobilplattform mit 12 Fahrzeug-Dossiers, 3-Wege-Vergleich und Live-NHTSA-Rückrufabfrage auf Next.js 15 & Vercel.",
           highlights: [
-            "50 US-Fahrzeug-Dossiers, 45 Vergleichsseiten und 8 datengetriebene Kaufratgeber",
+            "12 US-Fahrzeug-Dossiers, 11 Vergleichsseiten und 8 datengetriebene Kaufratgeber",
             "Live-Integration der US-DOT-NHTSA-Rückruf-API und Vercel-Blob-CMS",
             "Strukturierte JSON-LD-Daten (Car, FAQPage, BreadcrumbList) und Compliance-Seiten",
           ],
@@ -1052,9 +1052,9 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           liveUrl: "https://rpmscore.com",
           liveLabel: "Abrir rpmscore.com",
           description:
-            "Plataforma estadounidense de análisis automotriz, puntuación sobre 100 puntos y comparativa de vehículos con 50 fichas técnicas entre sedanes, SUVs, pickups, eléctricos y deportivos.",
+            "Plataforma estadounidense de análisis automotriz, puntuación sobre 100 puntos y comparativa de vehículos con 12 fichas técnicas entre sedanes, SUVs, pickups, eléctricos y deportivos.",
           detail:
-            "En desarrollo continuo con Next.js 15 App Router, TypeScript, Vercel Blob CMS, 45 comparativas estáticas de 3 vehículos, 8 guías de compra y consulta en tiempo real de llamadas a revisión de la NHTSA (EE. UU.).",
+            "En desarrollo continuo con Next.js 15 App Router, TypeScript, Vercel Blob CMS, 11 páginas de comparativas, un comparador de 3 vehículos, 8 guías de compra y consulta en tiempo real de llamadas a revisión de la NHTSA (EE. UU.).",
           stackLine: "Next.js 15 · TypeScript · Vercel Blob · API NHTSA · SEO JSON-LD",
           screens: [
             {
@@ -1075,14 +1075,14 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             "Diseñada para unificar especificaciones, versiones, costes, alertas de seguridad y comparativas directas en una arquitectura Next.js rápida e indexable con datos estructurados JSON-LD.",
           stepsTitle: "Qué se construyó",
           architectureSteps: [
-            "Estructuré 50 fichas de vehículos (/vehicles/[slug]) con versiones, puntuación sobre 100 y esquemas Car, FAQPage y BreadcrumbList en JSON-LD.",
-            "Desarrollé el comparador de 3 coches en paralelo (/compare y 45 rutas estáticas) con filtro de diferencias y selector por presupuesto mensual.",
+            "Estructuré 12 fichas de vehículos (/vehicles/[slug]) con versiones, puntuación sobre 100 y esquemas Car, FAQPage y BreadcrumbList en JSON-LD.",
+            "Desarrollé el comparador de 3 coches en paralelo (/compare y 11 rutas estáticas) con filtro de diferencias y selector por presupuesto mensual.",
             "Integré la consulta en directo de llamadas a revisión de U.S. DOT NHTSA (/api/nhtsa/recalls), búsqueda global y 8 guías programáticas.",
             "Implementé gestión CMS con Vercel Blob y páginas de cumplimiento normativo en producción sobre rpmscore.com.",
           ],
           outcomes: [
             { value: "rpmscore.com", label: "Plataforma activa en vivo" },
-            { value: "50 Fichas", label: "45 comparativas y 8 guías" },
+            { value: "12 Fichas", label: "11 comparativas y 8 guías" },
             { value: "API NHTSA", label: "Alertas DOT en vivo" },
           ],
         },
@@ -1314,9 +1314,9 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           meta: "Desarrollo activo · Mercado EE. UU.",
           period: "2026 – Actualidad",
           summary:
-            "Desarrollo y evolución continua de una plataforma automotriz en EE. UU. con 50 fichas de vehículos, comparador triple y consulta en vivo de alertas NHTSA sobre Next.js 15 y Vercel.",
+            "Desarrollo y evolución continua de una plataforma automotriz en EE. UU. con 12 fichas de vehículos, comparador triple y consulta en vivo de alertas NHTSA sobre Next.js 15 y Vercel.",
           highlights: [
-            "50 fichas técnicas de EE. UU., 45 comparativas estáticas y 8 guías programáticas de compra",
+            "12 fichas técnicas de EE. UU., 11 comparativas estáticas y 8 guías programáticas de compra",
             "Integración en vivo con la API de seguridad DOT NHTSA y CMS sobre Vercel Blob",
             "Datos estructurados JSON-LD (Car, FAQPage, BreadcrumbList) y cumplimiento normativo",
           ],
@@ -1471,9 +1471,9 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           liveUrl: "https://rpmscore.com",
           liveLabel: "rpmscore.com'u aç",
           description:
-            "Sedan, SUV, pickup, elektrikli ve spor araç kategorilerinde 50 ABD araç dosyasını, 100 puanlık sahiplik skorlarını ve yan yana karşılaştırmaları sunan platform.",
+            "Sedan, SUV, pickup, elektrikli ve spor araç kategorilerinde 12 ABD araç dosyasını, 100 puanlık sahiplik skorlarını ve yan yana karşılaştırmaları sunan platform.",
           detail:
-            "Next.js 15 App Router, TypeScript, Vercel Blob CMS, 45 statik 3'lü karşılaştırma sayfası, 8 alıcı rehberi ve canlı ABD DOT NHTSA güvenlik geri çağırma API entegrasyonu ile aktif olarak geliştirilmektedir.",
+            "Next.js 15 App Router, TypeScript, Vercel Blob CMS, 11 statik karşılaştırma sayfası, 3'lü karşılaştırma aracı, 8 alıcı rehberi ve canlı ABD DOT NHTSA güvenlik geri çağırma API entegrasyonu ile aktif olarak geliştirilmektedir.",
           stackLine: "Next.js 15 · TypeScript · Vercel Blob · NHTSA Recall API · JSON-LD SEO",
           screens: [
             {
@@ -1494,14 +1494,14 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             "ABD pazarındaki araç teknik verilerini, donanım paketlerini, güvenlik geri çağırma kayıtlarını ve karşılaştırmaları hızlı, JSON-LD uyumlu bir Next.js mimarisinde toplamak üzere kurgulandı.",
           stepsTitle: "Neler Yapıldı?",
           architectureSteps: [
-            "50 ABD araç dosyasını (/vehicles/[slug]) donanım kırılımları, 100 puanlık sahiplik değerlendirmesi ve Car + FAQPage + BreadcrumbList JSON-LD şemalarıyla kurdum.",
-            "Farkları vurgulayan 3'lü yan yana karşılaştırma motorunu (/compare ve 45 statik eşleşme rotası), aylık bütçe eşleştiriciyi ve kayıtlı garaj özelliğini geliştirdim.",
+            "12 ABD araç dosyasını (/vehicles/[slug]) donanım kırılımları, 100 puanlık sahiplik değerlendirmesi ve Car + FAQPage + BreadcrumbList JSON-LD şemalarıyla kurdum.",
+            "Farkları vurgulayan 3'lü yan yana karşılaştırma motorunu (/compare ve 11 statik eşleşme rotası), aylık bütçe eşleştiriciyi ve kayıtlı garaj özelliğini geliştirdim.",
             "Canlı ABD DOT NHTSA geri çağırma sorgusunu (/api/nhtsa/recalls), evrensel aramayı ve 8 programatik 2026 alıcı rehberini entegre ettim.",
             "Vercel Blob tabanlı CMS katmanı ve uyumluluk sayfalarıyla rpmscore.com üzerinde canlıya aldım.",
           ],
           outcomes: [
             { value: "rpmscore.com", label: "Aktif canlı platform" },
-            { value: "50 Dosya", label: "45 karşılaştırma & 8 rehber" },
+            { value: "12 Dosya", label: "11 karşılaştırma & 8 rehber" },
             { value: "NHTSA API", label: "Canlı güvenlik sorgusu" },
           ],
         },
@@ -1733,9 +1733,9 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           meta: "Aktif Geliştirme · ABD Pazarı",
           period: "2026 – Günümüz",
           summary:
-            "Next.js 15 ve Vercel üzerinde 50 ABD araç dosyası, 3'lü karşılaştırma motoru ve canlı NHTSA geri çağırma sorgusu sunan otomotiv araştırma platformunun geliştirilmesi.",
+            "Next.js 15 ve Vercel üzerinde 12 ABD araç dosyası, 3'lü karşılaştırma motoru ve canlı NHTSA geri çağırma sorgusu sunan otomotiv araştırma platformunun geliştirilmesi.",
           highlights: [
-            "50 ABD araç dosyası, 45 statik karşılaştırma rotası ve 8 alıcı rehberi",
+            "12 ABD araç dosyası, 11 statik karşılaştırma rotası ve 8 alıcı rehberi",
             "Canlı ABD DOT NHTSA güvenlik geri çağırma API entegrasyonu ve Vercel Blob CMS",
             "JSON-LD yapısal veri şemaları (Car, FAQPage, BreadcrumbList) ve uyumluluk altyapısı",
           ],
