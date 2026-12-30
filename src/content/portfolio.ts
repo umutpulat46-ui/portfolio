@@ -160,7 +160,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     meta: {
       title: "Kenan Umut Pulat — Web Designer & Website Manager",
       description:
-        "Next.js web platforms, 600+ page programmatic SEO architectures, interactive 3D interfaces, and active development of rpmscore.com. Based in Antalya, Türkiye.",
+        "Next.js web platforms, 550+ page programmatic SEO architectures, interactive 3D interfaces, and active development of rpmscore.com. Based in Antalya, Türkiye.",
     },
     cvHref: "/Kenan-Umut-Pulat-CV-EN.pdf",
     nav: {
@@ -180,7 +180,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       },
       headline: "Web platforms, programmatic SEO systems,",
       headlineAccent: "and interactive 3D interfaces.",
-      bio: "Currently building rpmscore.com while delivering Next.js web applications, 600+ page programmatic SEO architectures, and Three.js interfaces. I work comfortably both independently end-to-end and embedded inside product or agency teams across European and US time zones.",
+      bio: "Currently building rpmscore.com while delivering Next.js web applications, 550+ page programmatic SEO architectures, and Three.js interfaces. I deliver projects independently end-to-end and am ready to work in a team across European and US time zones.",
       primaryCta: "Get in touch",
       secondaryCta: "Explore projects",
       cvDownloadCta: "Download CV (PDF)",
@@ -188,7 +188,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       portraitLocation: "Antalya, TR",
       stats: [
         { number: "rpmscore.com", label: "Active U.S. automotive platform in development" },
-        { number: "600+", label: "Programmatic SEO pages shipped" },
+        { number: "550+", label: "Programmatic SEO pages built" },
         { number: "100+", label: "Industry templates & B2B landing pages" },
       ],
     },
@@ -238,7 +238,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           stepsTitle: "What Was Built",
           architectureSteps: [
             "Structured 12 U.S. vehicle dossiers (/vehicles/[slug]) with trim breakdowns, 100-point ownership scores, and Car + FAQPage + BreadcrumbList JSON-LD.",
-            "Built a 3-car side-by-side comparison engine (/compare and 11 static matchup routes) with difference highlighting, monthly budget matcher, and saved garage.",
+            "Built a 3-car side-by-side comparison engine (/compare and 11 static matchup routes) with difference highlighting, price and monthly insurance filters, and saved garage.",
             "Integrated live U.S. DOT NHTSA safety recall lookup (/api/nhtsa/recalls), universal search, and 8 programmatic 2026 U.S. buyer guides.",
             "Implemented a Vercel Blob backed CMS layer, referral attribution gateway, and compliance disclosures deployed live on rpmscore.com.",
           ],
@@ -286,11 +286,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             "Built the main agency website with service tiers, transparent package comparison, and direct WhatsApp onboarding.",
             "Developed the searchable Web Template Store with industry filtering and slide-out cart checkout.",
             "Produced 100+ responsive templates across healthcare/dietitian clinics, real estate, hospitality, and solar.",
-            "Backed the platform with 600+ Hub & Spoke programmatic SEO pages and Linux VPS / Nginx deployment.",
+            "Deployed the platform on a Linux VPS with Nginx.",
           ],
           outcomes: [
             { value: "100+", label: "Shipped industry templates" },
-            { value: "600+", label: "Programmatic SEO pages" },
             { value: "6 Months", label: "Full platform delivery" },
           ],
         },
@@ -389,13 +388,13 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           num: "05",
           client: "US Clean Energy Client · WI & VA",
           year: "2026",
-          title: "Precision Solar Architecture — Web & 275+ Page SEO Platform",
+          title: "Precision Solar Architecture — Web & 550+ Page SEO Platform",
           metricBadge: "Clean Energy & SEO",
           description:
             "Web architecture and programmatic SEO foundation built for a solar infrastructure platform serving residential estates and commercial facilities in Wisconsin and Virginia.",
           detail:
-            "Combined architectural layouts and a 3-phase engineering breakdown with 275+ Hub & Spoke SEO pages and a zip-code triggered AI qualification flow.",
-          stackLine: "Responsive Frontend · 275+ Programmatic SEO Pages · AI Lead Routing",
+            "Combined architectural layouts and a 3-phase engineering breakdown with 550+ Hub & Spoke SEO pages and a zip-code triggered AI qualification flow.",
+          stackLine: "Responsive Frontend · 550+ Programmatic SEO Pages · AI Lead Routing",
           screens: [
             {
               src: "/projects/sunbeam-1.jpg",
@@ -421,11 +420,11 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           architectureSteps: [
             "Designed responsive pages separating residential property assessments from commercial facility consultations.",
             "Structured the 3-phase methodology presentation covering utility kW/h data extraction, satellite mapping, and deployment.",
-            "Engineered 275+ dynamic programmatic SEO pages on a Hub & Spoke architecture.",
+            "Engineered 550+ dynamic programmatic SEO pages on a Hub & Spoke architecture.",
             "Implemented a zip-code triggered lead intake flow connected to an AI conversational assistant.",
           ],
           outcomes: [
-            { value: "275+ Pages", label: "Programmatic SEO rollout" },
+            { value: "550+ Pages", label: "Programmatic SEO rollout" },
             { value: "2 Segments", label: "Residential & commercial" },
             { value: "AI Routing", label: "Zip-code intake flow" },
           ],
@@ -445,7 +444,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     process: {
       kicker: "Working Setup",
       heading: "Independent ownership and smooth team collaboration.",
-      sub: "I have worked both solo—taking products from interface design through production deployment—and embedded inside remote teams alongside founders, designers, and backend engineers.",
+      sub: "I have delivered my projects solo, from interface design through production deployment, and I am ready to work inside a remote team.",
       portraitCaption: "Working across European and US Eastern hours from Antalya.",
       points: [
         {
@@ -461,7 +460,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         {
           num: "03",
           title: "Programmatic SEO & server deployment",
-          body: "Beyond frontend screens, I handle large-scale Hub & Spoke page generation (275–600+ pages), Vercel deploys, Linux VPS / Nginx configuration, and CRM/WhatsApp lead hooks.",
+          body: "Beyond frontend screens, I handle large-scale Hub & Spoke page generation (550+ pages), Vercel deploys, Linux VPS / Nginx configuration, and CRM/WhatsApp lead hooks.",
         },
       ],
     },
@@ -471,10 +470,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         "Active product engineering, US B2B agency delivery, independent builds, and formal web study.",
       entries: [
         {
-          role: "Founder & Developer",
+          role: "Web Designer & Website Manager",
           company: "RPM Score (rpmscore.com)",
           meta: "Active Development · U.S. Market",
-          period: "2026 – Present",
+          period: "Oct 2026 – Present",
           summary:
             "Building and maintaining a 12-vehicle U.S. automotive research, 3-car comparison, and NHTSA recall lookup platform on Next.js 15 and Vercel.",
           highlights: [
@@ -489,18 +488,18 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           meta: "Own U.S. agency · Closed",
           period: "May – Oct 2026",
           summary:
-            "Built the agency's template storefront, delivered B2B client platforms in fuel logistics and solar infrastructure, and scaled 600+ SEO pages.",
+            "Built the agency's template storefront, delivered B2B client platforms in fuel logistics and solar infrastructure, and scaled 550+ SEO pages.",
           highlights: [
-            "600+ dynamic and static pages deployed on a hybrid Hub & Spoke SEO architecture",
+            "550+ dynamic and static pages deployed on a hybrid Hub & Spoke SEO architecture",
             "100+ responsive industry templates and landing pages with interactive UI components",
             "Daily AI-assisted frontend production, VPS/Nginx server blocks, and B2B SOW scoping",
           ],
         },
         {
-          role: "Independent Web & Product Developer",
+          role: "Independent Web Designer",
           company: "Freelance & Open-Source Builds",
           meta: "Web & Mobile",
-          period: "2025 – Present",
+          period: "Sep 2025 – Present",
           summary:
             "End-to-end builds for hospitality, local businesses, and independent apps including Foodactor and Maritime Safety Tracker.",
           highlights: [
@@ -529,7 +528,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         },
         {
           title: "Programmatic SEO & Content",
-          description: "Structured page templates, JSON-LD schema, and internal linking systems at 250–600+ page scale.",
+          description: "Structured page templates, JSON-LD schema, and internal linking systems at 550+ page scale.",
           tools: "Programmatic SEO · Hub & Spoke Architecture · JSON-LD · B2B Funnels",
         },
         {
@@ -567,7 +566,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       copyEmail: "Copy address",
       copiedEmail: "Copied",
       downloadCv: "Download CV (PDF)",
-      timezoneNote: "Based in Antalya, Türkiye (UTC+3) · Available across European and US Eastern hours.",
+      timezoneNote: "Based in Antalya, Türkiye (UTC+3) · Available across European and US Eastern hours · English: B1.",
     },
     footer: {
       rights: "Kenan Umut Pulat — Antalya, Türkiye",
@@ -579,7 +578,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     meta: {
       title: "Kenan Umut Pulat — Web Designer & Website Manager",
       description:
-        "Next.js-Webplattformen, Programmatic-SEO-Architekturen mit über 600 Seiten, interaktive 3D-Interfaces und aktive Entwicklung von rpmscore.com. Standort Antalya, Türkei.",
+        "Next.js-Webplattformen, Programmatic-SEO-Architekturen mit über 550 Seiten, interaktive 3D-Interfaces und aktive Entwicklung von rpmscore.com. Standort Antalya, Türkei.",
     },
     cvHref: "/Kenan-Umut-Pulat-CV-EN.pdf",
     nav: {
@@ -599,7 +598,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       },
       headline: "Web-Plattformen, Programmatic SEO",
       headlineAccent: "und interaktive 3D-Interfaces.",
-      bio: "Aktuell entwickle ich rpmscore.com und setze Next.js-Webanwendungen, skalierbare Programmatic-SEO-Systeme (600+ Seiten) sowie Three.js-Interfaces um. Ich arbeite sowohl eigenständig End-to-End als auch direkt integriert in Produkt- und Agenturteams.",
+      bio: "Aktuell entwickle ich rpmscore.com und setze Next.js-Webanwendungen, skalierbare Programmatic-SEO-Systeme (550+ Seiten) sowie Three.js-Interfaces um. Ich arbeite sowohl eigenständig End-to-End als auch gern im Team.",
       primaryCta: "Kontakt aufnehmen",
       secondaryCta: "Projekte ansehen",
       cvDownloadCta: "Lebenslauf (PDF)",
@@ -607,7 +606,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       portraitLocation: "Antalya, TR",
       stats: [
         { number: "rpmscore.com", label: "Aktive US-Automobilplattform in Entwicklung" },
-        { number: "600+", label: "Veröffentlichte Programmatic-SEO-Seiten" },
+        { number: "550+", label: "Erstellte Programmatic-SEO-Seiten" },
         { number: "100+", label: "Branchen-Templates & B2B-Landingpages" },
       ],
     },
@@ -657,7 +656,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           stepsTitle: "Umgesetzte Module",
           architectureSteps: [
             "12 strukturierte Fahrzeug-Dossiers (/vehicles/[slug]) inkl. Car-, FAQPage- und BreadcrumbList-JSON-LD aufgebaut.",
-            "3-Fahrzeug-Vergleichs-Engine (/compare und 11 statische Vergleichsrouten) mit Differenzfilter und Budget-Matcher entwickelt.",
+            "3-Fahrzeug-Vergleichs-Engine (/compare und 11 statische Vergleichsrouten) mit Differenzfilter sowie Preis- und Versicherungsfiltern entwickelt.",
             "Live-Anbindung der US-Verkehrsbehörde NHTSA (/api/nhtsa/recalls), globale Suche und 8 datengetriebene Kaufratgeber integriert.",
             "CMS-Verwaltung über Vercel Blob sowie rechtliche Compliance-Seiten live auf rpmscore.com ausgerollt.",
           ],
@@ -705,11 +704,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             "Hauptseite der Agentur mit Leistungspaketen, Preisvergleich und direktem WhatsApp-Onboarding aufgebaut.",
             "Durchsuchbaren Template-Shop mit Branchenfiltern und Slide-out-Warenkorb entwickelt.",
             "Über 100 responsive Templates für Praxen, Immobilien, Gastronomie und Solaranbieter erstellt.",
-            "Plattform durch über 600 Programmatic-SEO-Seiten (Hub & Spoke) und Linux-VPS-/Nginx-Setup ergänzt.",
+            "Plattform auf einem Linux-VPS mit Nginx bereitgestellt.",
           ],
           outcomes: [
             { value: "100+", label: "Branchen-Templates" },
-            { value: "600+", label: "Programmatic-SEO-Seiten" },
             { value: "6 Monate", label: "Gesamtumsetzung" },
           ],
         },
@@ -808,13 +806,13 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           num: "05",
           client: "US-Solarenergie-Kunde · WI & VA",
           year: "2026",
-          title: "Precision Solar Architecture — Web & 275+ Seiten SEO-Plattform",
+          title: "Precision Solar Architecture — Web & 550+ Seiten SEO-Plattform",
           metricBadge: "Clean Energy & SEO",
           description:
             "Web-Architektur und Programmatic-SEO-Basis für eine Solar-Infrastruktur-Plattform für Privatimmobilien und Gewerbeanlagen in Wisconsin und Virginia.",
           detail:
-            "Kombiniert ein responsives Frontend und eine 3-Phasen-Projektmethodik mit über 275 Hub-&-Spoke-SEO-Seiten sowie PLZ-gesteuertem KI-Lead-Routing.",
-          stackLine: "Responsives Frontend · 275+ Programmatic-SEO-Seiten · KI-Lead-Routing",
+            "Kombiniert ein responsives Frontend und eine 3-Phasen-Projektmethodik mit über 550 Hub-&-Spoke-SEO-Seiten sowie PLZ-gesteuertem KI-Lead-Routing.",
+          stackLine: "Responsives Frontend · 550+ Programmatic-SEO-Seiten · KI-Lead-Routing",
           screens: [
             {
               src: "/projects/sunbeam-1.jpg",
@@ -840,11 +838,11 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           architectureSteps: [
             "Getrennte Einstiegspfade für private Wohnimmobilien und gewerbliche Anlagen umgesetzt.",
             "3-stufige Methodik rund um kWh-Datenextraktion, Luftbild-Mapping und Installation strukturiert.",
-            "Über 275 dynamische Programmatic-SEO-Seiten in einer Hub-&-Spoke-Struktur aufgebaut.",
+            "Über 550 dynamische Programmatic-SEO-Seiten in einer Hub-&-Spoke-Struktur aufgebaut.",
             "Postleitzahl-basiertes Lead-Formular mit direkter Übergabe an einen KI-Assistenten integriert.",
           ],
           outcomes: [
-            { value: "275+ Seiten", label: "Programmatic-SEO-Rollout" },
+            { value: "550+ Seiten", label: "Programmatic-SEO-Rollout" },
             { value: "2 Segmente", label: "Privat & Gewerbe" },
             { value: "KI-Routing", label: "PLZ-Lead-Qualifizierung" },
           ],
@@ -864,7 +862,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     process: {
       kicker: "Arbeitsweise",
       heading: "Eigenständige Umsetzung oder nahtlose Teamarbeit.",
-      sub: "Ich arbeite sowohl eigenständig – vom ersten Interface-Entwurf bis zum Live-Server – als auch direkt eingebunden in verteilte Produkt- und Agenturteams.",
+      sub: "Meine Projekte habe ich bisher eigenständig umgesetzt, vom ersten Interface-Entwurf bis zum Live-Server. Ich bin bereit, in einem Remote-Team zu arbeiten.",
       portraitCaption: "Aus Antalya flexibel in europäischen und US-Zeitzonen verfügbar.",
       points: [
         {
@@ -880,7 +878,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         {
           num: "03",
           title: "Programmatic SEO & Server-Betrieb",
-          body: "Neben dem Frontend übernehme ich skalierbare Hub-&-Spoke-Seitenstrukturen (275–600+ Seiten), Vercel-Deployments, Linux-VPS-/Nginx-Setup und CRM-/WhatsApp-Anbindungen.",
+          body: "Neben dem Frontend übernehme ich skalierbare Hub-&-Spoke-Seitenstrukturen (550+ Seiten), Vercel-Deployments, Linux-VPS-/Nginx-Setup und CRM-/WhatsApp-Anbindungen.",
         },
       ],
     },
@@ -890,10 +888,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         "Aktive Produktentwicklung, US-B2B-Agenturumsetzung, eigene Projekte und Studium.",
       entries: [
         {
-          role: "Gründer & Entwickler",
+          role: "Webdesigner & Website-Manager",
           company: "RPM Score (rpmscore.com)",
           meta: "Aktive Entwicklung · US-Markt",
-          period: "2026 – Heute",
+          period: "Okt. 2026 – Heute",
           summary:
             "Entwicklung und laufender Ausbau einer US-Automobilplattform mit 12 Fahrzeug-Dossiers, 3-Wege-Vergleich und Live-NHTSA-Rückrufabfrage auf Next.js 15 & Vercel.",
           highlights: [
@@ -908,18 +906,18 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           meta: "Eigene US-Agentur · Geschlossen",
           period: "Mai – Okt. 2026",
           summary:
-            "Aufbau des Agentur-Template-Shops, Umsetzung von B2B-Kundenplattformen in Kraftstofflogistik und Solarenergie sowie Skalierung auf über 600 SEO-Seiten.",
+            "Aufbau des Agentur-Template-Shops, Umsetzung von B2B-Kundenplattformen in Kraftstofflogistik und Solarenergie sowie Skalierung auf über 550 SEO-Seiten.",
           highlights: [
-            "Über 600 dynamische und statische Seiten auf hybrider Hub-&-Spoke-SEO-Architektur",
+            "Über 550 dynamische und statische Seiten auf hybrider Hub-&-Spoke-SEO-Architektur",
             "Über 100 responsive Branchen-Templates mit interaktiven UI-Komponenten",
             "KI-gestützte Frontend-Produktion, VPS-/Nginx-Konfiguration und B2B-Leistungsbeschreibungen",
           ],
         },
         {
-          role: "Freiberuflicher Web- & Produktentwickler",
+          role: "Freiberuflicher Webdesigner",
           company: "Kunden- & Eigenprojekte",
           meta: "Web & Mobil",
-          period: "2025 – Heute",
+          period: "Sept. 2025 – Heute",
           summary:
             "End-to-End-Umsetzungen für Hotellerie, lokale Unternehmen sowie eigene Produkte wie Foodactor und Maritime Safety Tracker.",
           highlights: [
@@ -948,7 +946,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         },
         {
           title: "Programmatic SEO & Struktur",
-          description: "Skalierbare Seitenvorlagen, JSON-LD-Schema und interne Verlinkung für 250–600+ Seiten.",
+          description: "Skalierbare Seitenvorlagen, JSON-LD-Schema und interne Verlinkung für 550+ Seiten.",
           tools: "Programmatic SEO · Hub & Spoke · JSON-LD · B2B-Funnels",
         },
         {
@@ -986,7 +984,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       copyEmail: "Adresse kopieren",
       copiedEmail: "Kopiert",
       downloadCv: "CV laden (PDF)",
-      timezoneNote: "Standort Antalya, Türkei (UTC+3) · Verfügbar zu europäischen und US-Ostküstenzeiten (Arbeitssprache: Englisch).",
+      timezoneNote: "Standort Antalya, Türkei (UTC+3) · Verfügbar zu europäischen und US-Ostküstenzeiten (Englisch: B1).",
     },
     footer: {
       rights: "Kenan Umut Pulat — Antalya, Türkei",
@@ -998,7 +996,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     meta: {
       title: "Kenan Umut Pulat — Web Designer & Website Manager",
       description:
-        "Plataformas web en Next.js, arquitecturas de SEO programático (+600 páginas), interfaces 3D interactivas y desarrollo activo de rpmscore.com. Desde Antalya, Turquía.",
+        "Plataformas web en Next.js, arquitecturas de SEO programático (+550 páginas), interfaces 3D interactivas y desarrollo activo de rpmscore.com. Desde Antalya, Turquía.",
     },
     cvHref: "/Kenan-Umut-Pulat-CV-EN.pdf",
     nav: {
@@ -1018,7 +1016,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       },
       headline: "Plataformas web, SEO programático",
       headlineAccent: "e interfaces 3D interactivas.",
-      bio: "Actualmente desarrollo rpmscore.com y construyo aplicaciones web con Next.js, sistemas de SEO programático de más de 600 páginas e interfaces Three.js. Trabajo con soltura tanto de forma autónoma de principio a fin como integrado en equipos de producto o agencias en horarios de Europa y EE. UU.",
+      bio: "Actualmente desarrollo rpmscore.com y construyo aplicaciones web con Next.js, sistemas de SEO programático de más de 550 páginas e interfaces Three.js. Entrego proyectos de forma autónoma de principio a fin y estoy listo para trabajar en equipo, en horarios de Europa y EE. UU.",
       primaryCta: "Contactar",
       secondaryCta: "Ver proyectos",
       cvDownloadCta: "Descargar CV (PDF)",
@@ -1026,7 +1024,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       portraitLocation: "Antalya, TR",
       stats: [
         { number: "rpmscore.com", label: "Plataforma automotriz de EE. UU. en desarrollo activo" },
-        { number: "600+", label: "Páginas de SEO programático publicadas" },
+        { number: "550+", label: "Páginas de SEO programático creadas" },
         { number: "100+", label: "Plantillas sectoriales y landing pages B2B" },
       ],
     },
@@ -1076,7 +1074,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           stepsTitle: "Qué se construyó",
           architectureSteps: [
             "Estructuré 12 fichas de vehículos (/vehicles/[slug]) con versiones, puntuación sobre 100 y esquemas Car, FAQPage y BreadcrumbList en JSON-LD.",
-            "Desarrollé el comparador de 3 coches en paralelo (/compare y 11 rutas estáticas) con filtro de diferencias y selector por presupuesto mensual.",
+            "Desarrollé el comparador de 3 coches en paralelo (/compare y 11 rutas estáticas) con filtro de diferencias y filtros de precio y seguro mensual.",
             "Integré la consulta en directo de llamadas a revisión de U.S. DOT NHTSA (/api/nhtsa/recalls), búsqueda global y 8 guías programáticas.",
             "Implementé gestión CMS con Vercel Blob y páginas de cumplimiento normativo en producción sobre rpmscore.com.",
           ],
@@ -1124,11 +1122,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             "Desarrollé la web principal de la agencia con comparativa de planes, servicios y contacto inmediato por WhatsApp.",
             "Construí la tienda de plantillas con filtros por industria y carrito lateral.",
             "Produje más de 100 plantillas responsivas para clínicas, inmobiliaria, hostelería y energía solar.",
-            "Desplegué más de 600 páginas de SEO programático (Hub & Spoke) sobre servidor Linux VPS con Nginx.",
+            "Desplegué la plataforma en un servidor Linux VPS con Nginx.",
           ],
           outcomes: [
             { value: "100+", label: "Plantillas sectoriales" },
-            { value: "600+", label: "Páginas de SEO programático" },
             { value: "6 Meses", label: "Entrega completa" },
           ],
         },
@@ -1227,13 +1224,13 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           num: "05",
           client: "Cliente de Energía Solar · WI & VA (EE. UU.)",
           year: "2026",
-          title: "Arquitectura Solar de Precisión — Web y Plataforma SEO (+275 páginas)",
+          title: "Arquitectura Solar de Precisión — Web y Plataforma SEO (+550 páginas)",
           metricBadge: "Energía y SEO",
           description:
             "Arquitectura web y base de SEO programático desarrollada para una plataforma de infraestructura solar residencial e industrial en Wisconsin y Virginia.",
           detail:
-            "Combina diseño adaptable y metodología técnica en 3 fases con más de 275 páginas SEO Hub & Spoke y enrutamiento por código postal hacia un asistente de IA.",
-          stackLine: "Frontend Adaptable · +275 Páginas SEO Programático · Enrutamiento IA",
+            "Combina diseño adaptable y metodología técnica en 3 fases con más de 550 páginas SEO Hub & Spoke y enrutamiento por código postal hacia un asistente de IA.",
+          stackLine: "Frontend Adaptable · +550 Páginas SEO Programático · Enrutamiento IA",
           screens: [
             {
               src: "/projects/sunbeam-1.jpg",
@@ -1259,11 +1256,11 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           architectureSteps: [
             "Desarrollé flujos de conversión diferenciados para propietarios residenciales e instalaciones comerciales.",
             "Estructuré la presentación en 3 fases: historial kW/h, mapeo satelital y puesta en marcha.",
-            "Implementé más de 275 páginas dinámicas de SEO programático bajo estructura Hub & Spoke.",
+            "Implementé más de 550 páginas dinámicas de SEO programático bajo estructura Hub & Spoke.",
             "Integré un captador por código postal conectado directamente al asistente conversacional de IA.",
           ],
           outcomes: [
-            { value: "+275 Páginas", label: "Despliegue SEO programático" },
+            { value: "+550 Páginas", label: "Despliegue SEO programático" },
             { value: "2 Segmentos", label: "Residencial y comercial" },
             { value: "Flujo IA", label: "Captación por código postal" },
           ],
@@ -1283,7 +1280,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     process: {
       kicker: "Forma de trabajo",
       heading: "Autonomía completa e integración directa en equipo.",
-      sub: "He trabajado tanto de forma independiente—llevando proyectos desde el diseño de interfaz hasta el servidor en producción—como integrado dentro de equipos remotos junto a fundadores, diseñadores y backend.",
+      sub: "Hasta ahora he realizado mis proyectos de forma independiente, desde el diseño de interfaz hasta el servidor en producción, y estoy listo para trabajar en un equipo remoto.",
       portraitCaption: "Desde Antalya con disponibilidad para horarios de Europa y EE. UU.",
       points: [
         {
@@ -1299,7 +1296,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         {
           num: "03",
           title: "SEO programático e infraestructura",
-          body: "Además del frontend, configuro despliegues masivos de SEO (275–600+ páginas), Vercel, servidores Linux VPS / Nginx y flujos de leads por WhatsApp y CRM.",
+          body: "Además del frontend, configuro despliegues masivos de SEO (550+ páginas), Vercel, servidores Linux VPS / Nginx y flujos de leads por WhatsApp y CRM.",
         },
       ],
     },
@@ -1309,10 +1306,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         "Desarrollo activo de producto, entregas B2B para EE. UU., proyectos independientes y estudios técnicos.",
       entries: [
         {
-          role: "Fundador y Desarrollador",
+          role: "Diseñador Web y Gestor de Sitios",
           company: "RPM Score (rpmscore.com)",
           meta: "Desarrollo activo · Mercado EE. UU.",
-          period: "2026 – Actualidad",
+          period: "Oct 2026 – Actualidad",
           summary:
             "Desarrollo y evolución continua de una plataforma automotriz en EE. UU. con 12 fichas de vehículos, comparador triple y consulta en vivo de alertas NHTSA sobre Next.js 15 y Vercel.",
           highlights: [
@@ -1327,18 +1324,18 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           meta: "Agencia propia en EE. UU. · Cerrada",
           period: "May – oct 2026",
           summary:
-            "Construcción de la tienda de plantillas de la agencia, entregas B2B en logística energética y solar, y escalado de más de 600 páginas de SEO programático.",
+            "Construcción de la tienda de plantillas de la agencia, entregas B2B en logística energética y solar, y escalado de más de 550 páginas de SEO programático.",
           highlights: [
-            "Más de 600 páginas dinámicas y estáticas bajo arquitectura Hub & Spoke",
+            "Más de 550 páginas dinámicas y estáticas bajo arquitectura Hub & Spoke",
             "Más de 100 plantillas responsivas con componentes de interfaz interactivos",
             "Producción frontend asistida por IA, configuración Nginx/VPS y definición de alcance B2B",
           ],
         },
         {
-          role: "Desarrollador Web y de Producto Independiente",
+          role: "Diseñador Web Independiente",
           company: "Proyectos freelance y código abierto",
           meta: "Web y Móvil",
-          period: "2025 – Actualidad",
+          period: "Sep 2025 – Actualidad",
           summary:
             "Desarrollos completos para hostelería, negocios locales y aplicaciones propias como Foodactor y Maritime Safety Tracker.",
           highlights: [
@@ -1367,7 +1364,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         },
         {
           title: "SEO Programático y Estructura",
-          description: "Plantillas escalables, esquema JSON-LD y enlazado interno para 250–600+ páginas.",
+          description: "Plantillas escalables, esquema JSON-LD y enlazado interno para 550+ páginas.",
           tools: "Programmatic SEO · Hub & Spoke · JSON-LD · Embudos B2B",
         },
         {
@@ -1405,7 +1402,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       copyEmail: "Copiar correo",
       copiedEmail: "Copiado",
       downloadCv: "Descargar CV (PDF)",
-      timezoneNote: "Con base en Antalya, Turquía (UTC+3) · Disponible en horario europeo y Costa Este de EE. UU. (idioma de trabajo: inglés).",
+      timezoneNote: "Con base en Antalya, Turquía (UTC+3) · Disponible en horario europeo y Costa Este de EE. UU. (inglés: B1).",
     },
     footer: {
       rights: "Kenan Umut Pulat — Antalya, Turquía",
@@ -1417,7 +1414,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     meta: {
       title: "Kenan Umut Pulat — Web Tasarımcı & Site Yöneticisi",
       description:
-        "Next.js web platformları, 600+ sayfalık programatik SEO sistemleri, etkileşimli 3D arayüzler ve aktif olarak geliştirilen rpmscore.com. Antalya, Türkiye.",
+        "Next.js web platformları, 550+ sayfalık programatik SEO sistemleri, etkileşimli 3D arayüzler ve aktif olarak geliştirilen rpmscore.com. Antalya, Türkiye.",
     },
     cvHref: "/Kenan-Umut-Pulat-CV-TR.pdf",
     nav: {
@@ -1437,7 +1434,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       },
       headline: "Web platformları, programatik SEO sistemleri",
       headlineAccent: "ve etkileşimli 3D arayüzler.",
-      bio: "Şu anda aktif olarak rpmscore.com platformunu geliştirirken; Next.js web uygulamaları, 600+ sayfalık programatik SEO mimarileri ve Three.js arayüzler üretiyorum. Hem tek başıma uçtan uca proje tesliminde hem de ürün veya ajans ekipleriyle birlikte koordineli çalışmada aktif deneyime sahibim.",
+      bio: "Şu anda aktif olarak rpmscore.com platformunu geliştirirken; Next.js web uygulamaları, 550+ sayfalık programatik SEO mimarileri ve Three.js arayüzler üretiyorum. Projelerimi tek başıma uçtan uca teslim ediyorum, ekip içinde çalışmaya da hazırım.",
       primaryCta: "İletişime geç",
       secondaryCta: "Projeleri incele",
       cvDownloadCta: "CV İndir (PDF)",
@@ -1445,7 +1442,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       portraitLocation: "Antalya, TR",
       stats: [
         { number: "rpmscore.com", label: "Aktif geliştirilen ABD otomotiv platformu" },
-        { number: "600+", label: "Yayına alınan programatik SEO sayfası" },
+        { number: "550+", label: "Hazırlanan programatik SEO sayfası" },
         { number: "100+", label: "Sektörel şablon & B2B açılış sayfası" },
       ],
     },
@@ -1495,7 +1492,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           stepsTitle: "Neler Yapıldı?",
           architectureSteps: [
             "12 ABD araç dosyasını (/vehicles/[slug]) donanım kırılımları, 100 puanlık sahiplik değerlendirmesi ve Car + FAQPage + BreadcrumbList JSON-LD şemalarıyla kurdum.",
-            "Farkları vurgulayan 3'lü yan yana karşılaştırma motorunu (/compare ve 11 statik eşleşme rotası), aylık bütçe eşleştiriciyi ve kayıtlı garaj özelliğini geliştirdim.",
+            "Farkları vurgulayan 3'lü yan yana karşılaştırma motorunu (/compare ve 11 statik eşleşme rotası), fiyat ve aylık sigorta filtrelerini ve kayıtlı garaj özelliğini geliştirdim.",
             "Canlı ABD DOT NHTSA geri çağırma sorgusunu (/api/nhtsa/recalls), evrensel aramayı ve 8 programatik 2026 alıcı rehberini entegre ettim.",
             "Vercel Blob tabanlı CMS katmanı ve uyumluluk sayfalarıyla rpmscore.com üzerinde canlıya aldım.",
           ],
@@ -1543,11 +1540,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
             "Hizmet paketleri, fiyat karşılaştırma ve doğrudan WhatsApp iletişim akışlarını içeren ana platformu kurdum.",
             "Sektör bazlı arama, filtreleme ve yan sepet çekmecesine sahip şablon mağazasını geliştirdim.",
             "Sağlık/diyetisyen kliniklerinden gayrimenkul ve enerjiye 100'ü aşkın duyarlı şablon ürettim.",
-            "600+ Hub & Spoke programatik SEO sayfası ve Linux VPS / Nginx sunucu yönlendirmeleriyle yayına aldım.",
+            "Platformu Linux VPS / Nginx üzerinde yayına aldım.",
           ],
           outcomes: [
             { value: "100+", label: "Sektörel şablon" },
-            { value: "600+", label: "Programatik SEO sayfası" },
             { value: "6 Ay", label: "Tam kapsamlı teslimat" },
           ],
         },
@@ -1646,13 +1642,13 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           num: "05",
           client: "ABD Güneş Enerjisi Platformu · WI & VA",
           year: "2026",
-          title: "Veri Odaklı Güneş Enerjisi ve 275+ Sayfa SEO Platformu",
+          title: "Veri Odaklı Güneş Enerjisi ve 550+ Sayfa SEO Platformu",
           metricBadge: "Enerji & SEO",
           description:
             "Wisconsin ve Virginia'daki konut ve ticari tesisler için geliştirilen güneş enerjisi web mimarisi ve programatik SEO altyapısı.",
           detail:
-            "Duyarlı arayüz ve 3 aşamalı mühendislik sunumuyla birlikte 275+ Hub & Spoke SEO sayfasını ve posta kodu bazlı AI ön eleme akışını birleştirir.",
-          stackLine: "Duyarlı Ön Yüz · 275+ Programatik SEO Sayfası · AI Talep Yönlendirme",
+            "Duyarlı arayüz ve 3 aşamalı mühendislik sunumuyla birlikte 550+ Hub & Spoke SEO sayfasını ve posta kodu bazlı AI ön eleme akışını birleştirir.",
+          stackLine: "Duyarlı Ön Yüz · 550+ Programatik SEO Sayfası · AI Talep Yönlendirme",
           screens: [
             {
               src: "/projects/sunbeam-1.jpg",
@@ -1678,11 +1674,11 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           architectureSteps: [
             "Konut mülk sahipleri ve ticari tesisler için iki ayrı dönüşüm akışı oluşturdum.",
             "kW/s veri çıkarımı, uydu modellemesi ve devreye almayı anlatan 3 aşamalı metodolojiyi kurdum.",
-            "Hub & Spoke yapısında 275+ dinamik programatik SEO sayfası ürettim.",
+            "Hub & Spoke yapısında 550+ dinamik programatik SEO sayfası ürettim.",
             "Posta kodu girişiyle ziyaretçiyi doğrudan AI asistanına yönlendiren form akışını bağladım.",
           ],
           outcomes: [
-            { value: "275+ Sayfa", label: "Programatik SEO altyapısı" },
+            { value: "550+ Sayfa", label: "Programatik SEO altyapısı" },
             { value: "2 Segment", label: "Konut & ticari tesis" },
             { value: "AI Yönlendirme", label: "Posta kodu bazlı akış" },
           ],
@@ -1702,7 +1698,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
     process: {
       kicker: "Çalışma Düzeni",
       heading: "Bağımsız teslimat ve ekip içi uyumlu çalışma.",
-      sub: "Projeleri hem tek başıma arayüzden canlı sunucu kurulumuna kadar uçtan uca üstlenebiliyor, hem de kurucular, tasarımcılar ve geliştiricilerden oluşan ekiplerin iş akışına doğrudan dahil olabiliyorum.",
+      sub: "Projelerimi bugüne kadar tek başıma, arayüzden canlı sunucuya kadar teslim ettim. Uzaktan bir ekipte çalışmaya da hazırım.",
       portraitCaption: "Antalya'dan Avrupa ve ABD saat dilimlerine uyumlu çalışıyorum.",
       points: [
         {
@@ -1718,7 +1714,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         {
           num: "03",
           title: "Programatik SEO ve canlı sunucu kurulumu",
-          body: "Ön yüz kodlamasının yanında 275–600+ sayfalık Hub & Spoke SEO kurgularını, Vercel dağıtımlarını, Linux VPS / Nginx ayarlarını ve WhatsApp/CRM entegrasyonlarını yürütüyorum.",
+          body: "Ön yüz kodlamasının yanında 550+ sayfalık Hub & Spoke SEO kurgularını, Vercel dağıtımlarını, Linux VPS / Nginx ayarlarını ve WhatsApp/CRM entegrasyonlarını yürütüyorum.",
         },
       ],
     },
@@ -1728,10 +1724,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         "Aktif ürün geliştirme, ABD ajans teslimatları, bağımsız projeler ve akademik eğitim.",
       entries: [
         {
-          role: "Kurucu & Geliştirici",
+          role: "Web Tasarımcı & Web Sitesi Yöneticisi",
           company: "RPM Score (rpmscore.com)",
           meta: "Aktif Geliştirme · ABD Pazarı",
-          period: "2026 – Günümüz",
+          period: "Ekim 2026 – Günümüz",
           summary:
             "Next.js 15 ve Vercel üzerinde 12 ABD araç dosyası, 3'lü karşılaştırma motoru ve canlı NHTSA geri çağırma sorgusu sunan otomotiv araştırma platformunun geliştirilmesi.",
           highlights: [
@@ -1746,18 +1742,18 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           meta: "Kendi ABD ajansım · Kapandı",
           period: "Mayıs – Ekim 2026",
           summary:
-            "Ajansın şablon mağazası, yakıt lojistiği ve güneş enerjisi alanındaki B2B müşteri platformları ile 600+ SEO sayfasının kurulumu.",
+            "Ajansın şablon mağazası, yakıt lojistiği ve güneş enerjisi alanındaki B2B müşteri platformları ile 550+ SEO sayfasının kurulumu.",
           highlights: [
-            "Hub & Spoke mimarisinde 600+ dinamik ve statik SEO sayfası",
+            "Hub & Spoke mimarisinde 550+ dinamik ve statik SEO sayfası",
             "100+ duyarlı sektörel şablon ve etkileşimli arayüz bileşeni",
             "VPS / Nginx sunucu yapılandırması, domain yönlendirme ve B2B kapsam dokümantasyonu",
           ],
         },
         {
-          role: "Bağımsız Web & Ürün Geliştirici",
+          role: "Bağımsız Web Tasarımcı",
           company: "Freelance & Açık Kaynak Projeler",
           meta: "Web & Mobil",
-          period: "2025 – Günümüz",
+          period: "Eylül 2025 – Günümüz",
           summary:
             "Turizm, yerel işletmeler ve Foodactor, Maritime Safety Tracker gibi kendi ürünlerim için uçtan uca geliştirme.",
           highlights: [
@@ -1786,7 +1782,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
         },
         {
           title: "Programatik SEO & Mimari",
-          description: "250–600+ sayfa ölçeğinde şablon yapısı, JSON-LD ve iç linkleme kurgusu.",
+          description: "550+ sayfa ölçeğinde şablon yapısı, JSON-LD ve iç linkleme kurgusu.",
           tools: "Programmatic SEO · Hub & Spoke · JSON-LD · B2B Hunileri",
         },
         {
