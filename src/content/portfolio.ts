@@ -158,7 +158,7 @@ export interface SiteContent {
 export const SITE_CONTENT: Record<Locale, SiteContent> = {
   en: {
     meta: {
-      title: "Kenan Umut Pulat — Web & AI Operations",
+      title: "Kenan Umut Pulat — Web Designer & Website Manager",
       description:
         "Next.js web platforms, 600+ page programmatic SEO architectures, interactive 3D interfaces, and active development of rpmscore.com. Based in Antalya, Türkiye.",
     },
@@ -172,7 +172,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       talkCta: "Get in touch",
     },
     hero: {
-      locationLine: "Web & AI Operations · Antalya, Türkiye (UTC+3)",
+      locationLine: "Web Designer & Website Manager · Antalya, Türkiye (UTC+3)",
       activeBuild: {
         label: "Active build",
         name: "rpmscore.com",
@@ -184,7 +184,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       primaryCta: "Get in touch",
       secondaryCta: "Explore projects",
       cvDownloadCta: "Download CV (PDF)",
-      portraitRole: "Web & AI Operations",
+      portraitRole: "Web Designer & Website Manager",
       portraitLocation: "Antalya, TR",
       stats: [
         { number: "rpmscore.com", label: "Active U.S. automotive platform in development" },
@@ -256,7 +256,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           title: "Ravion Digital Media — Agency Platform & 100+ Template Store",
           metricBadge: "Agency & Store",
           description:
-            "Web platform, fixed-price package funnel, and searchable Web Template Store built over a six-month delivery period for a US-based digital media agency.",
+            "Web platform, fixed-price package funnel, and searchable Web Template Store built over six months for my own US digital media agency.",
           detail:
             "Delivered 100+ responsive templates spanning healthcare, clinical nutrition, commercial real estate, and solar, paired with cart checkout and direct WhatsApp lead routing.",
           stackLine: "Next.js · Tailwind CSS · 100+ Templates · Store Cart · Nginx VPS",
@@ -484,10 +484,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           ],
         },
         {
-          role: "Web & AI Operations",
+          role: "Founder & Web Systems Designer",
           company: "Ravion Digital Media LLC",
-          meta: "US-Based Agency",
-          period: "2026 (6 mos)",
+          meta: "Own U.S. agency · Closed",
+          period: "May – Oct 2026",
           summary:
             "Built the agency's template storefront, delivered B2B client platforms in fuel logistics and solar infrastructure, and scaled 600+ SEO pages.",
           highlights: [
@@ -577,7 +577,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
 
   de: {
     meta: {
-      title: "Kenan Umut Pulat — Web & AI Operations",
+      title: "Kenan Umut Pulat — Web Designer & Website Manager",
       description:
         "Next.js-Webplattformen, Programmatic-SEO-Architekturen mit über 600 Seiten, interaktive 3D-Interfaces und aktive Entwicklung von rpmscore.com. Standort Antalya, Türkei.",
     },
@@ -591,7 +591,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       talkCta: "Kontakt",
     },
     hero: {
-      locationLine: "Web & AI Operations · Antalya, Türkei (UTC+3)",
+      locationLine: "Web Designer & Website Manager · Antalya, Türkei (UTC+3)",
       activeBuild: {
         label: "Aktives Projekt",
         name: "rpmscore.com",
@@ -603,7 +603,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       primaryCta: "Kontakt aufnehmen",
       secondaryCta: "Projekte ansehen",
       cvDownloadCta: "Lebenslauf (PDF)",
-      portraitRole: "Web & AI Operations",
+      portraitRole: "Web Designer & Website Manager",
       portraitLocation: "Antalya, TR",
       stats: [
         { number: "rpmscore.com", label: "Aktive US-Automobilplattform in Entwicklung" },
@@ -675,7 +675,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           title: "Ravion Digital Media — Agentur-Plattform & 100+ Template-Shop",
           metricBadge: "Agentur & Shop",
           description:
-            "Hauptplattform, Festpreis-Paketstruktur und durchsuchbarer Template-Shop, umgesetzt in einem sechsmonatigen Projekt für eine US-Digitalagentur.",
+            "Hauptplattform, Festpreis-Paketstruktur und durchsuchbarer Template-Shop, in sechs Monaten für meine eigene US-Digitalagentur umgesetzt.",
           detail:
             "Über 100 responsive Templates für Gesundheitswesen, Ernährungsberatung, Gewerbeimmobilien und Solar – kombiniert mit Warenkorb-Checkout und WhatsApp-Lead-Routing.",
           stackLine: "Next.js · Tailwind CSS · 100+ Templates · Shop-Checkout · Nginx VPS",
@@ -903,10 +903,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           ],
         },
         {
-          role: "Web & AI Operations",
+          role: "Gründer & Web Systems Designer",
           company: "Ravion Digital Media LLC",
-          meta: "US-Agentur",
-          period: "2026 (6 Mon.)",
+          meta: "Eigene US-Agentur · Geschlossen",
+          period: "Mai – Okt. 2026",
           summary:
             "Aufbau des Agentur-Template-Shops, Umsetzung von B2B-Kundenplattformen in Kraftstofflogistik und Solarenergie sowie Skalierung auf über 600 SEO-Seiten.",
           highlights: [
@@ -996,7 +996,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
 
   es: {
     meta: {
-      title: "Kenan Umut Pulat — Web & AI Operations",
+      title: "Kenan Umut Pulat — Web Designer & Website Manager",
       description:
         "Plataformas web en Next.js, arquitecturas de SEO programático (+600 páginas), interfaces 3D interactivas y desarrollo activo de rpmscore.com. Desde Antalya, Turquía.",
     },
@@ -1010,7 +1010,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       talkCta: "Contactar",
     },
     hero: {
-      locationLine: "Web & AI Operations · Antalya, Turquía (UTC+3)",
+      locationLine: "Web Designer & Website Manager · Antalya, Turquía (UTC+3)",
       activeBuild: {
         label: "Desarrollo activo",
         name: "rpmscore.com",
@@ -1022,7 +1022,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       primaryCta: "Contactar",
       secondaryCta: "Ver proyectos",
       cvDownloadCta: "Descargar CV (PDF)",
-      portraitRole: "Web & AI Operations",
+      portraitRole: "Web Designer & Website Manager",
       portraitLocation: "Antalya, TR",
       stats: [
         { number: "rpmscore.com", label: "Plataforma automotriz de EE. UU. en desarrollo activo" },
@@ -1094,7 +1094,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           title: "Ravion Digital Media — Plataforma de agencia y tienda de +100 plantillas",
           metricBadge: "Agencia y tienda",
           description:
-            "Plataforma web, embudo de paquetes a precio fijo y tienda filtrable de plantillas web desarrollada durante seis meses para una agencia digital estadounidense.",
+            "Plataforma web, embudo de paquetes a precio fijo y tienda filtrable de plantillas web desarrollada durante seis meses para mi propia agencia digital en EE. UU.",
           detail:
             "Más de 100 plantillas adaptables para salud, nutrición clínica, inmobiliaria comercial y energía solar, integradas con carrito de compra y contacto directo por WhatsApp.",
           stackLine: "Next.js · Tailwind CSS · +100 Plantillas · Carrito · Nginx VPS",
@@ -1322,10 +1322,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           ],
         },
         {
-          role: "Web & AI Operations",
+          role: "Fundador y Web Systems Designer",
           company: "Ravion Digital Media LLC",
-          meta: "Agencia en EE. UU.",
-          period: "2026 (6 meses)",
+          meta: "Agencia propia en EE. UU. · Cerrada",
+          period: "May – oct 2026",
           summary:
             "Construcción de la tienda de plantillas de la agencia, entregas B2B en logística energética y solar, y escalado de más de 600 páginas de SEO programático.",
           highlights: [
@@ -1415,7 +1415,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
 
   tr: {
     meta: {
-      title: "Kenan Umut Pulat — Web & AI Operasyon",
+      title: "Kenan Umut Pulat — Web Tasarımcı & Site Yöneticisi",
       description:
         "Next.js web platformları, 600+ sayfalık programatik SEO sistemleri, etkileşimli 3D arayüzler ve aktif olarak geliştirilen rpmscore.com. Antalya, Türkiye.",
     },
@@ -1429,7 +1429,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       talkCta: "İletişime geç",
     },
     hero: {
-      locationLine: "Web & AI Operasyon · Antalya, Türkiye (UTC+3)",
+      locationLine: "Web Tasarımcı & Site Yöneticisi · Antalya, Türkiye (UTC+3)",
       activeBuild: {
         label: "Aktif geliştirme",
         name: "rpmscore.com",
@@ -1441,7 +1441,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
       primaryCta: "İletişime geç",
       secondaryCta: "Projeleri incele",
       cvDownloadCta: "CV İndir (PDF)",
-      portraitRole: "Web & AI Operations",
+      portraitRole: "Web Designer & Website Manager",
       portraitLocation: "Antalya, TR",
       stats: [
         { number: "rpmscore.com", label: "Aktif geliştirilen ABD otomotiv platformu" },
@@ -1513,7 +1513,7 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           title: "Ravion Digital Media — Ajans Platformu ve 100+ Şablon Mağazası",
           metricBadge: "Ajans & Mağaza",
           description:
-            "ABD merkezli dijital medya ajansı için 6 aylık süreçte geliştirilen ana web platformu, sabit fiyatlı paket akışı ve sektörel web şablon mağazası.",
+            "ABD'de kurduğum dijital medya ajansı için 6 ayda geliştirdiğim ana web platformu, sabit fiyatlı paket akışı ve sektörel web şablon mağazası.",
           detail:
             "Sağlık, klinik diyetisyenlik, ticari gayrimenkul ve güneş enerjisi dahil 100'den fazla mobil uyumlu şablon, sepet akışı ve WhatsApp talep yönlendirmesi içerir.",
           stackLine: "Next.js · Tailwind CSS · 100+ Şablon · Sepet Akışı · Nginx VPS",
@@ -1741,10 +1741,10 @@ export const SITE_CONTENT: Record<Locale, SiteContent> = {
           ],
         },
         {
-          role: "Web & AI Operasyon",
+          role: "Kurucu & Web Sistemleri Tasarımcısı",
           company: "Ravion Digital Media LLC",
-          meta: "ABD Merkezli Ajans",
-          period: "2026 (6 ay)",
+          meta: "Kendi ABD ajansım · Kapandı",
+          period: "Mayıs – Ekim 2026",
           summary:
             "Ajansın şablon mağazası, yakıt lojistiği ve güneş enerjisi alanındaki B2B müşteri platformları ile 600+ SEO sayfasının kurulumu.",
           highlights: [

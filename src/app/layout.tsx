@@ -7,7 +7,7 @@ import "@fontsource/ibm-plex-mono/500.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Kenan Umut Pulat — Web & AI Operations",
+  title: "Kenan Umut Pulat — Web Designer & Website Manager",
   description:
     "Next.js web platforms, 600+ page programmatic SEO architectures, interactive 3D interfaces, and active development of rpmscore.com. Based in Antalya, Türkiye.",
 };

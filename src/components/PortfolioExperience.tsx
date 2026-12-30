@@ -8,7 +8,7 @@ import { HeroSplineScene } from "./HeroSplineScene";
 import { ScrollProjectStack } from "./ScrollProjectStack";
 
 const CONTACT_EMAIL = "umutpulat46@gmail.com";
-const LINKEDIN_URL = "https://www.linkedin.com/in/kenan-umut-pulat-984869361";
+const LINKEDIN_URL = "https://www.linkedin.com/in/kenan-umut-pulat";
 const GITHUB_URL = "https://github.com/umutpulat46-ui";
 const LOCALES: Locale[] = ["en", "de", "es", "tr"];
 
